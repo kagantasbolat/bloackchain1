@@ -1,5 +1,5 @@
  # Blockchain Assignment 1
-
+/Users/kagantasbolat/.local/bin/python3.15 -m unittest discover -s tests -v
 Group: SE - 2502 
 Student name: Tasbolat Kagan 
 File uploaded in Zip format! 
@@ -41,6 +41,13 @@ Requires **Python 3.10+** (standard library only, no `pip install` needed).
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+### Run of test
+
+```
+/Users/kagantasbolat/.local/bin/python3.15 -m unittest discover -s tests -v
+```
+
 
 ### 2. Start two clients sharing the same file
 Open two terminal windows in the project folder:
