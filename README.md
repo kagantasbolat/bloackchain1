@@ -1,5 +1,9 @@
  # Blockchain Assignment 1
 
+Group: SE - 2502 
+Student name: Tasbolat Kagan 
+File uploaded in Zip format! 
+
 > **Warning (Learning project only):** This code is simplified and has not been audited. Never use it for real data or real money.  
 > **Files containing machine-generated lines:** `sha256.py`, `merkle.py`, `ledger_store.py`, `node_ops.py`, `main.py`, `tests/test_chain.py`.
 
